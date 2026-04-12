@@ -11,9 +11,7 @@ namespace Clinic_API.Data.EntitiesConfigurations
 
             builder.HasKey(f => f.Id);
 
-            builder.HasOne(f => f.Patient)
-                .WithOne(p => p.Feedback)
-                .HasForeignKey<Feedback>(f => f.PatientId);
+           
                 
 
 

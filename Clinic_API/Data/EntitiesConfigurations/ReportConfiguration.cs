@@ -10,9 +10,7 @@ namespace Clinic_API.Data.EntitiesConfigurations
         {
             builder.HasKey(r => r.Id);
 
-            builder.HasOne(r => r.Maneger)
-                .WithMany(m => m.Reports)
-                .HasForeignKey(m => m.MangerId);
+            
         }
     }
 }

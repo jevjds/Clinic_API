@@ -13,6 +13,10 @@ namespace Clinic_API.Data.EntitiesConfigurations
             builder.HasOne(r => r.MedicalHistory)
                 .WithMany(m => m.RecordsData)
                 .HasForeignKey(m => m.MedicalHistoryId);
+
+            builder.Property(r => r.MedicineType)
+                  .HasConversion<string>();
+
         }
     }
 }

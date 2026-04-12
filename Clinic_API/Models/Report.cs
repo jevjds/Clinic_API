@@ -23,8 +23,8 @@ namespace Clinic_API.Models
         public string Type { get; set; } = string.Empty; //  financial, performance, bookings
 
 
-        public int MangerId { get; set; }
+       
 
-        public Maneger Maneger { get; set; }
+       
     }
 }

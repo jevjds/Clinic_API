@@ -2,18 +2,28 @@
 
 namespace Clinic_API.Models
 {
+
+    public enum MedicineType
+    {
+        Tablets,   
+        Syrup,     
+        Injection  
+    }
     public class RecordDataForPatient
     {
         public int Id { get; set; }
 
-        public string AnalysisPdfPath { get; set; } = string.Empty;// Path Of Pdf for labs
-        public string AnalysisImagesPath { get; set; } = string.Empty;// Path of Image For labs 
-        public string PrescriptionImagePath { get; set; } = string.Empty; //  path of last prescription
-
         public string MedicationNames { get; set; } = string.Empty;
+        public int MdeicationTimes {  get; set; }
+        public MedicineType MedicineType { get; set; }
+        public string Symptoms { get; set; } = string.Empty;
+
+        public string Diagnosis { get; set; } = string.Empty;
+
+        public string Notes { get; set; } = string.Empty;
 
         public int MedicalHistoryId { get; set; }
-        public MedicalHistory MedicalHistory { get; set; }
+        public MedicalHistory? MedicalHistory { get; set; }
 
     }
 

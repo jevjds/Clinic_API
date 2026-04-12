@@ -28,9 +28,5 @@ namespace Clinic_API.Models
         public TimeSpan SlotDuration { get; set; }
 
 
-        // doctor 
-
-        public int DoctorId { get; set; }
-        public Doctor? Doctor { get; set; }
     }
 }

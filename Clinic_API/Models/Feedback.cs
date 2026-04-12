@@ -8,8 +8,6 @@ namespace Clinic_API.Models
         public DateTime Date { get; set; }
         public string Data { get; set; } = string.Empty;
 
-        public int PatientId { get; set; }
-
-        public Patient Patient { get; set; }
+       
     }
 }

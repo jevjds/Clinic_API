@@ -9,8 +9,7 @@ namespace Clinic_API.Data.EntitiesConfigurations
         {
             builder.HasKey(b => b.Id);//pk
 
-            builder.Property(b => b.Type)
-               .IsRequired();
+          
 
             builder.Property(b => b.Status)
                    .IsRequired();
@@ -20,9 +19,7 @@ namespace Clinic_API.Data.EntitiesConfigurations
                    .HasForeignKey<Booking>(b => b.PaymentId);// FK
 
 
-            builder.HasOne(b => b.Patient)
-                   .WithOne(p => p.Booking)
-                   .HasForeignKey<Booking>(b => b.PatientId);// FK
+           
                   
         }
     }
